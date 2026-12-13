@@ -12,12 +12,10 @@
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-  &emsp;
   <img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Shell"/>
   <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity"/>
   <img src="https://img.shields.io/badge/Typst-239DAD?style=flat-square&logo=typst&logoColor=white" alt="Typst"/>
   <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white" alt="LaTeX"/>
-  &emsp;
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
@@ -31,18 +29,17 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/MBTI-INTP-66ccff" alt="MBTI · INTP"/>
-  <img src="https://img.shields.io/badge/Coding-兴趣是最好的老师-purple" alt="Coding · 兴趣是最好的老师"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/%F0%9F%8C%9FSimple%20Code,%20Deep%20Insight%F0%9F%8C%9F-B39DDB?style=for-the-badge&labelColor=B39DDB&logoColor=white" alt="🌟Simple Code, Deep Insight🌟" width="320"/>
+  <img src="https://img.shields.io/badge/%F0%9F%8C%9FSimple%20Code,%20Deep%20Insight%F0%9F%8C%9F-B39DDB?style=for-the-badge&labelColor=B39DDB&logoColor=white" alt="🌟Simple Code, Deep Insight🌟"/>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/QingyunQian/snk/output/github-contribution-grid-snake-dark.svg">
-    <img width="100%" src="https://raw.githubusercontent.com/QingyunQian/snk/output/github-contribution-grid-snake.svg" alt="A snake tracing my GitHub contributions.">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg">
+    <img width="100%" src="./assets/contributions-light.svg" alt="Contributions">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-rose-dark.svg">
+    <img width="100%" src="./assets/snake-rose-light.svg" alt="A snake tracing my GitHub contributions.">
   </picture>
 </p>
 
