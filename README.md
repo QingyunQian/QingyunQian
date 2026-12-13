@@ -3,7 +3,7 @@
     <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/quantum-mobile-still.png">
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/quantum-still.png">
     <source media="(max-width: 600px)" srcset="./assets/quantum-mobile.webp">
-    <img width="100%" src="./assets/quantum.webp" alt="Welcome! I'm Qingyun Qian · Quantum Physics × AI. The greeting and name type out beside a red globe of binary digits rotating gently about its tilted axis.">
+    <img width="100%" src="./assets/quantum.webp" alt="Welcome! I'm Qingyun Qian · Quantum Physics × AI. A Bell-state circuit sits below the subtitle beside a rotating red globe of binary digits.">
   </picture>
 </p>
 
@@ -43,11 +43,7 @@
   </picture>
 </p>
 
-<details>
-  <summary><strong>GitHub stats</strong></summary>
-
-  <p align="center">
-    <img width="55%" alt="Qingyun Qian’s GitHub activity" src="https://github-readme-stats-one-bice.vercel.app/api?username=QingyunQian&amp;theme=dracula&amp;show_icons=true&amp;include_all_commits=true&amp;role=OWNER,ORGANIZATION_MEMBER">
-    <img width="40%" alt="Most used languages on GitHub" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=QingyunQian&amp;show_icons=true&amp;include_all_commits=true&amp;langs_count=8&amp;layout=compact&amp;theme=dracula&amp;role=OWNER,ORGANIZATION_MEMBER">
-  </p>
-</details>
+<p align="center">
+  <img width="455" alt="Qingyun Qian’s GitHub activity" src="https://github-readme-stats-one-bice.vercel.app/api?username=QingyunQian&amp;theme=dracula&amp;show_icons=true&amp;include_all_commits=true&amp;role=OWNER,ORGANIZATION_MEMBER">
+  <img width="330" alt="Most used languages on GitHub" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=QingyunQian&amp;show_icons=true&amp;include_all_commits=true&amp;langs_count=8&amp;layout=compact&amp;theme=dracula&amp;role=OWNER,ORGANIZATION_MEMBER">
+</p>
